@@ -5,6 +5,8 @@ pub(crate) mod metainfo;
 pub(crate) mod peer;
 pub mod tracker;
 pub mod manager;
+pub mod dht;
+
 
 pub fn parse(data: &[u8]) -> Result<Metainfo, String> {
     let (bencode, _) = bencoding::parse_bencode(data)?;
